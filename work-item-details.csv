@@ -1,0 +1,170 @@
+issue_key,issue_priority,issue_type,issue_summary
+OMT-10,Medium,Epic,Transactions
+OMT-11,Medium,Epic,Enquiries & Statements
+OMT-118,High,Test Case, Verify that the manager can log in successfully using valid credentials
+OMT-119,High,Test Case,Verify that the system handles a User ID containing leading spaces correctly
+OMT-12,Medium,Epic,Cross-cutting
+OMT-120,High,Test Case,Verify that the password field masks entered characters
+OMT-121,High,Test Case,Verify that the manager can log out successfully
+OMT-122,High,Test Case,Verify that the customer can log out successfully
+OMT-123,High,Test Case, Verify that the application redirects the user to the login page after logout
+OMT-124,High,Test Case,Verify that the browser Back button does not restore the authenticated session after logout
+OMT-125,High,Test Case,Verify that refreshing the page after logout does not restore the user's session
+OMT-126,High,Test Case,Verify that a logged-out user cannot access the home page URL directly
+OMT-127,High,Test Case,Verify that the user can log in again successfully after logout
+OMT-128,High,Test Case,Verify Deleting an Existing Valid Account Successfully
+OMT-129,High,Test Case,Verify That Canceling the Delete Operation Does Not Delete the Account
+OMT-13,High,Story,Login as manager or customer
+OMT-130,Medium,Test Case,Check that Deleted account cannot be deleted again
+OMT-131,High,Test Case,Verify That the System Prevents Deleting an Account with an Empty Account Number
+OMT-132,High,Test Case,Check that system prevent  deleting Account with number contains letters only
+OMT-133,High,Test Case,Check that system prevent deleting account with number contains special characters only
+OMT-134,High,Test Case,Check that system prevent deleting Non-existing account 
+OMT-135,Low,Test Case,"Verify That the System Prevents Deleting an Account Using a Negative, Decimal, or Zero Account Number"
+OMT-136,High,Test Case,Verify That the System Prevents Deleting an Account Belonging to Another Manager
+OMT-137,High,Test Case,Verify That Customers Are Not Allowed to Delete Accounts
+OMT-138,High,Test Case,Check that Delete Account page is not accessible without login
+OMT-139,High,Test Case,Verify That the Delete Account Page Does Not Contain Spelling Mistakes
+OMT-14,Medium,Story,Logout
+OMT-140,High,Test Case,Check that data remains after connection lost while deleting 
+OMT-141,Medium,Test Case,Verify that the user can successfully change the password
+OMT-142,Medium,Test Case,Verify that the user cannot change the password with a blank old password
+OMT-143,Medium,Test Case,Verify that the user cannot change the password with a blank new password
+OMT-144,Medium,Test Case,Verify that the user cannot change the password with a blank confirm password
+OMT-145,Medium,Test Case,Verify that the user cannot change the password when both new password fields are empty
+OMT-146,Medium,Test Case,Verify that the user cannot change the password when all password fields are empty
+OMT-147,Medium,Test Case,Verify that the user cannot set a password without numbers.
+OMT-148,Medium,Test Case,Verify that the user cannot change the password using a new password without special characters
+OMT-149,Medium,Test Case,Verify that the user cannot change the password using a new password without numbers or special characters
+OMT-15,High,Story,Change password
+OMT-150,Medium,Test Case,Verify that the user cannot change the password using a weak password
+OMT-151,Medium,Test Case,Verify that the user cannot change the password when the new and confirm passwords do not match
+OMT-152,Medium,Test Case,Verify that the user cannot change the password using an incorrect old password
+OMT-153,Medium,Test Case,Verify that the old password remains unchanged after cancelling the password change
+OMT-154,Medium,Test Case,Verify that the system handles Arabic letters in the new password
+OMT-155,Medium,Test Case,Verify that the user cannot change the password using only emojis
+OMT-156,Medium,Test Case, Verify that the user can cancel the password change operation
+OMT-157,Medium,Test Case,Verify that the user can navigate between password fields using the Tab key
+OMT-158,Medium,Test Case,Verify that the Manager can access their own Change Password page
+OMT-159,Medium,Test Case,Verify that the Manager cannot find an option to change a customer's password
+OMT-16,Medium,Story,Manager cannot change customer passwords
+OMT-160,Medium,Test Case,Verify that the Manager cannot access customer password options through browser navigation
+OMT-161,Medium,Test Case,verify show balance as customer with valid data 
+OMT-162,Medium,Test Case,verify show balance as a manager with valid data 
+OMT-163,Medium,Test Case,verfiy show balance as a customer or manager with wrong ID 
+OMT-164,Medium,Test Case,verify show balance with left ID blank 
+OMT-165,Medium,Test Case,verify write special character in ID
+OMT-166,Medium,Test Case,verify write text in ID 
+OMT-167,Medium,Test Case,verify write a non-exist ID 
+OMT-168,Medium,Test Case, verify add space before or after ID
+OMT-169,Medium,Test Case,verify write ID in decimal
+OMT-17,High,Story,Add new customer
+OMT-170,Medium,Test Case,verify as a manager enter account not under him
+OMT-171,Medium,Test Case,verify when i click reset button all the data is cleared 
+OMT-172,High,Test Case,Validate deposit with valid data increases balance
+OMT-173,High,Test Case,Validate blank account number and amount show errors
+OMT-174,High,Test Case,Validate letters and special characters in account and amount
+OMT-175,Medium,Test Case,validate blank description shows error
+OMT-176,High,Test Case,Validate invalid / non-existent account
+OMT-177,High,Test Case,Validate account not associated with the manager
+OMT-178,High,Test Case,"Validate boundary amounts: 0, 1, and a very large value"
+OMT-179,Medium,Test Case,"Validate leading/trailing space, sign and format tricks in amount and account"
+OMT-18,Medium,Story,Edit customer details
+OMT-180,High,Test Case,Validate double-click Submit and refresh after success
+OMT-181,Medium,Test Case,Validate customer cannot access Deposit; UI and Reset check
+OMT-182,High,Test Case,Validate withdraw valid amount decreases balance
+OMT-183,High,Test Case,Validate blank fields validation
+OMT-184,High,Test Case,Validate letters and special characters in account and amount
+OMT-185,High,Test Case,Validate invalid account
+OMT-186,High,Test Case,Validate insufficient balance 
+OMT-187,High,Test Case,Validate account not associated with the manager
+OMT-188,High,Test Case,"Validate boundary: balance minus 1, exact balance, balance plus 1"
+OMT-189,High,Test Case,"Validate zero, negative, decimal and format-trick amounts"
+OMT-19,Medium,Story,Delete customer
+OMT-190,Medium,Test Case,Validate deposit then withdraw same amount returns original balance
+OMT-191,Medium,Test Case,"Validate customer role, direct URL, Reset and field order"
+OMT-192,High,Test Case,Validate a valid transfer updates both balances
+OMT-193,High,Test Case,"Validate blank payer, payee, amount, description"
+OMT-194,High,Test Case,Validate letters and special characters in each field
+OMT-195,High,Test Case,Validate invalid payer or payee account
+OMT-196,High,Test Case,Validate same source and destination
+OMT-197,High,Test Case,Validate the insufficient balance
+OMT-198,High,Test Case,"Validate ownership: customer from own account only, manager from associated account only"
+OMT-199,High,Test Case,"Validate the boundary: exact balance, 0, negative, decimal"
+OMT-20,High,Story,Create new account
+OMT-200,High,Test Case,Validate double-click Submit and refresh/back after success
+OMT-201,Medium,Test Case,"Validate UI check, Reset and statement verification on both accounts"
+OMT-202,High,Test Case,Validate Login works in Chrome at normal size
+OMT-203,High,Test Case,Validate Invalid login handling in Chrome
+OMT-204,High,Test Case,Validate add customer and create account flow at 100% zoom
+OMT-205,High,Test Case,"Validate deposit, withdrawal and fund transfer flow in Chrome"
+OMT-206,Medium,Test Case,Validate statement pages show correct data and layout
+OMT-207,Medium,Test Case,Validate zoom at 80% and 125% on every core page
+OMT-208,Medium,Test Case,Validate that resize the browser window
+OMT-209,High,Test Case,"Validate Reload, Back and Forward on each page"
+OMT-21,Medium,Story,Edit account
+OMT-210,Low,Test Case,"Validate Chrome-specific behaviour: autofill, password manager, alerts and Reset"
+OMT-211,Medium,Test Case,"Validate fresh session: incognito, cleared cache and multiple tabs"
+OMT-212,High,Bug,Application allows login with a valid User-ID and an empty password
+OMT-213,High,Bug,The browser's back button allows access to previously authenticated pages after logout
+OMT-214,High,Bug,The application allows logged-out users to access the authenticated home page URL directly
+OMT-215,Medium,Bug,The application allows password change when the New Password field is empty
+OMT-216,Medium,Bug,The application allows password change when the Confirm Password field is empty
+OMT-217,Medium,Bug,The application does not validate empty New Password and Confirm Password fields
+OMT-218,Medium,Bug,The application accepts a weak password that does not meet password-strength requirements
+OMT-219,High,Test Case,Check that system rejects editing with empty account number
+OMT-22,Medium,Story,Delete account
+OMT-220,High,Test Case,check that system rejects editing account with letter in account number
+OMT-221,High,Test Case,Check that system rejects editing account with special character in account number field
+OMT-222,High,Test Case,Verify that the system prevents editing a non-existing account.
+OMT-223,High,Test Case,Verify that the system prevents a manager from editing an account belonging to another manager
+OMT-224,High,Test Case,Check that entering valid account details opens the editing form 
+OMT-225,High,Test Case,Check that system accept changing saving account to current 
+OMT-226,Medium,Test Case,Verify that the system successfully updates an account with a valid balance.
+OMT-227,High,Test Case,Check that system rejects updating balance to empty balance
+OMT-228,High,Test Case,Check that system rejects updating balance with characters
+OMT-229,High,Test Case,Verify that the system prevents updating an account with a negative balance
+OMT-23,High,Story,Deposit money
+OMT-230,Highest,Bug,System crash while deleting valid account 
+OMT-231,Medium,Bug,"Short title of the problem, e.g. ""Deposit form fields overlap when the window is resized to half width"
+OMT-232,High,Bug,"Fund Transfer page shows wrong labels or field order, Reset does not clear the fields, and the payer and payee statements do not record the transfer correctly"
+OMT-233,High,Bug,"Customer can see the Deposit menu and open the Deposit page by URL, and the manager's Deposit form has wrong labels or field order and a Reset button that does not clear the fields"
+OMT-24,High,Story,Withdraw money
+OMT-25,High,Story,Transfer funds
+OMT-26,High,Story,Balance enquiry
+OMT-27,Medium,Story,Mini statement
+OMT-28,Medium,Story,Customized statement
+OMT-29,Low,Story,Reset button clears every form
+OMT-30,High,Story,Role-based access to modules
+OMT-31,Low,Story,Site is intuitive for non-technical users
+OMT-32,Medium,Story,Works in Chrome
+OMT-37,Highest,Test Case,Verify that the user can log in successfully using valid credentials
+OMT-38,High,Test Case,Verify that user can't login with empty ID
+OMT-39,High,Test Case,Verify that user can't login with empty password
+OMT-40,High,Test Case,Verify that customer or manager can't login with empty fields
+OMT-41,High,Test Case,Verify that customer or manager can't login with invalid ID
+OMT-42,High,Test Case,Verify that customer or manager can't login with invalid password
+OMT-45,High,Test Case,Create Saving account with valid data
+OMT-46,High,Test Case,Create Current account with valid data
+OMT-60,High,Test Case,Second Saving account for the same customer
+OMT-61,High,Test Case,Current account for a customer who already has a Saving account
+OMT-62,High,Test Case,Third account for the same customer
+OMT-63,Medium,Test Case,Empty Customer ID
+OMT-64,Medium,Test Case,Customer ID with letters
+OMT-65,Medium,Test Case,Customer ID with special characters
+OMT-66,Medium,Test Case,Customer ID with a leading space
+OMT-67,Medium,Test Case,Deposit at the minimum (500)
+OMT-68,Medium,Test Case,Deposit just above the minimum (501)
+OMT-69,Medium,Test Case,Deposit just below the minimum (499)
+OMT-7,Medium,Epic,Authentication & Password
+OMT-70,Medium,Test Case,Deposit of zero
+OMT-71,Medium,Test Case,Negative deposit
+OMT-72,Medium,Test Case,Letters in deposit
+OMT-73,Medium,Test Case,Empty deposit
+OMT-74,Medium,Test Case,Special characters in deposit
+OMT-75,Medium,Test Case,Customer under a different manager
+OMT-76,High,Test Case,Customer role cannot access New Account
+OMT-77,Low,Test Case,Field labels and order
+OMT-78,Medium,Test Case,Reset button
+OMT-8,Medium,Epic,Customer Management
+OMT-9,Medium,Epic,Account Management
